@@ -1,0 +1,3 @@
+## Usage
+
+    pychecktiff <image path>
