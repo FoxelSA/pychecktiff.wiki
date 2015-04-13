@@ -14,6 +14,7 @@ The development version is the latest available commit of the _master_ branch.
 _pycheckjpeg_ has been tested on Ubuntu 14.04 LTS and comes with the following package dependencies:
 
 * __python-dev__
+* __libtiff5-dev__
 
 ## Installation
 
